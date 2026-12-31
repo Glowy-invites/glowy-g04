@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Sample Invitation | Lily & Noah — Wedding Invitation | Lily &amp; Noah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&family=Gulzar&family=Italianno&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <!-- 1. Cover Overlay (fixed, z-index 50, constrained to 430px) -->
+  <div class="cover" id="cover" role="button" tabindex="0" aria-label="Tap to open invitation">
+    <img class="cover-img" src="./cover.webp" alt="Invitation cover" />
+    <video class="cover-video" id="openVideo" muted playsinline webkit-playsinline preload="auto">
+      <source src="./open.mp4" type="video/mp4" />
+    </video>
+    <div class="cover-text" id="coverText">
+      <p class="cover-ar">An invitation just for you</p>
+      <p class="cover-en">&nbsp;</p>
+      <p class="cover-hint">
+        <span class="hint-ar">Invitation</span>
+        <span class="hint-dot">•</span>
+        <span class="hint-en">Tap to open</span>
+      </p>
+    </div>
+  </div>
+
+  <main class="app" id="app">
+    <!-- Falling petals (whole page, always running, constrained to 430px column) -->
+    <div id="petals" aria-hidden="true"></div>
+
+    <!-- Watercolor background washes -->
+    <div class="washes" aria-hidden="true">
+      <img class="wash wash-1" src="./wash-a.webp" alt="" />
+      <img class="wash wash-2" src="./wash-b.webp" alt="" />
+      <img class="wash wash-3" src="./wash-c.webp" alt="" />
+      <img class="wash wash-4" src="./wash-a.webp" alt="" />
+      <img class="wash wash-5" src="./wash-b.webp" alt="" />
+      <img class="wash wash-6" src="./wash-c.webp" alt="" />
+    </div>
+
+    <!-- 2. Welcome / Quote Section (#hero) -->
+    <section class="sec sec-hero" id="hero">
+      <div class="bouquet-wrap bq-hero-tr ha ha-fade" style="--d:0s">
+        <img class="bouquet mask-rb sway" style="--origin:top left;--sd:0s" src="./fl-1.webp" alt="" aria-hidden="true" />
+      </div>
+
+      <div class="sec-inner hero-inner">
+        <p class="family-title ha" style="--d:.08s">The Bennett Wedding</p>
+        <p class="bismillah-en ha" style="--d:.22s">Together with their families</p>
+
+        <div class="bloom-divider ha" style="--d:.38s" aria-hidden="true">
+          <span class="div-line"></span>
+          <img class="div-bloom bloom" src="./bloom.webp" alt="" />
+          <span class="div-line div-line-flip"></span>
+        </div>
+
+        <blockquote class="verse-ar ha" style="--d:.52s">
+          &ldquo;Whatever our souls are made of, his and mine are the same.&rdquo;
+        </blockquote>
+        <p class="surah-ar ha" style="--d:.66s">&mdash; Emily Bront&euml;</p>
+      </div>
+
+      <div class="bouquet-wrap bq-hero-bl">
+        <img class="bouquet mask-lt sway" style="--origin:bottom right;--sd:-2s" src="./fl-2.webp" alt="" aria-hidden="true" />
+      </div>
+    </section>
+
+    <!-- 3. Names Section (#ptNames) -->
+    <section class="sec sec-names" id="ptNames">
+      <div class="bouquet-wrap bq-names-tr">
+        <img class="bouquet mask-rb sway" style="--origin:top left;--sd:-4s" src="./fl-3.webp" alt="" aria-hidden="true" />
+      </div>
+
+      <div class="sec-inner names-inner">
+
+        <p class="monogram rv" style="--d:.1s" aria-label="L and N">L&amp;N</p>
+
+        <p class="celebrate-ar rv" style="--d:.2s">We’re getting married</p>
+        <p class="celebrate-en rv" style="--d:.2s">&nbsp;</p>
+
+        <h1 class="couple-names rv" style="--d:.3s">
+          <span class="name-ar">Lily</span>
+          <img class="name-ring" src="./debla.png" alt="&" />
+          <span class="name-ar">Noah</span>
+        </h1>
+        <p class="couple-en rv" style="--d:.35s">Lily &amp; Noah</p>
+
+        <div class="bloom-divider rv" style="--d:.4s" aria-hidden="true">
+          <span class="div-line"></span>
+          <img class="div-bloom bloom" src="./bloom.webp" alt="" />
+          <span class="div-line div-line-flip"></span>
+        </div>
+
+        <p class="date-ar rv" style="--d:.5s">Saturday, May 22, 2027</p>
+        <p class="date-en rv" style="--d:.5s">05/22/2027</p>
+
+        <div class="time-pill rv" style="--d:.6s">
+          <span>5:00 PM</span>
+          <span class="pill-dot">•</span>
+          <span class="time-pill-en">ET</span>
+        </div>
+
+        <p class="venue-short rv" style="--d:.65s">Conservatory Garden – Central Park, New York, NY</p>
+
+        <a href="#rsvp" class="btn-burg rv" style="--d:.7s">
+          <span>RSVP</span>
+          <span class="btn-dot">•</span>
+          <span class="btn-en">Reply</span>
+        </a>
+      </div>
+
+      <div class="bouquet-wrap bq-names-bl">
+        <img class="bouquet mask-lt sway" style="--origin:bottom right;--sd:-6s" src="./fl-4.webp" alt="" aria-hidden="true" />
+      </div>
+    </section>
+
+    <!-- 4. Countdown Section (#countdown) -->
+    <section class="sec sec-countdown" id="countdown">
+      <div class="cd-float" id="cdFloat" aria-hidden="true"></div>
+      <div class="cd-wash" aria-hidden="true"></div>
+
+      <!-- shared heart shape, put once inside the countdown section -->
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+          <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+            <stop offset="1" stop-color="#fff" stop-opacity=".05"/>
+          </linearGradient>
+          <g id="heartShape">
+            <path d="M50 89C22 69 3 51 3 30 3 15 14 4 28 4c9 0 17 5 22 13 5-8 13-13 22-13 14 0 25 11 25 26 0 21-19 39-47 59Z"
+                  fill="url(#hg)" stroke="rgba(255,255,255,.28)" stroke-width="1"/>
+            <path d="M18 22c3-6 9-9 15-8" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-linecap="round"/>
+          </g>
+        </defs>
+      </svg>
+
+      <div class="sec-inner cd-inner">
+        <h2 class="sec-title-ar cd-title-ar rv" style="--d:0s">Countdown</h2>
+        <p class="sec-title-en cd-title-en rv" style="--d:.1s">&nbsp;</p>
+        <p class="sec-sub-ar cd-sub-ar rv" style="--d:.2s">Until our wedding day</p>
+        <p class="sec-sub-en cd-sub-en rv" style="--d:.2s">&nbsp;</p>
+
+        <div class="cd-grid">
+          <div class="cd-heart" data-u="d"><svg class="shape" viewBox="0 0 100 92"><use href="#heartShape"/></svg><span class="num" id="cdD">0</span><span class="ar">Days</span><span class="en">&nbsp;</span></div>
+          <div class="cd-heart" data-u="h"><svg class="shape" viewBox="0 0 100 92"><use href="#heartShape"/></svg><span class="num" id="cdH">0</span><span class="ar">Hours</span><span class="en">&nbsp;</span></div>
+          <div class="cd-heart" data-u="m"><svg class="shape" viewBox="0 0 100 92"><use href="#heartShape"/></svg><span class="num" id="cdM">0</span><span class="ar">Minutes</span><span class="en">&nbsp;</span></div>
+          <div class="cd-heart" data-u="s" id="cdSecHeart"><svg class="shape" viewBox="0 0 100 92"><use href="#heartShape"/></svg><span class="num" id="cdS">0</span><span class="ar">Seconds</span><span class="en">&nbsp;</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Details of the Day -->
+    <section class="sec sec-details" id="details">
+      <div class="bouquet-wrap bq-det-tr">
+        <img class="bouquet mask-lb sway" style="--origin:top right;--sd:-3.5s" src="./fl-5.webp" alt="" aria-hidden="true" />
+      </div>
+
+      <div class="sec-inner det-inner">
+        <h2 class="sec-title-ar rv" style="--d:0s">Wedding details</h2>
+        <p class="sec-title-en rv" style="--d:.1s">&nbsp;</p>
+        <p class="sec-sub-ar rv" style="--d:.2s">All you need to know</p>
+        <p class="sec-sub-en rv" style="--d:.2s">&nbsp;</p>
+
+        <div class="card det-card rv" style="--d:.25s">
+          <div class="pin-circle rvs" style="--d:.1s" aria-hidden="true">
+            <!-- Lucide map-pin -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+
+          <p class="det-loc-ar rv" style="--d:.1s">Venue</p>
+          <p class="det-loc-en rv" style="--d:.15s">New York City</p>
+
+          <h3 class="det-venue-ar rv" style="--d:.2s">Conservatory Garden</h3>
+          <p class="det-city-ar rv" style="--d:.25s">Central Park, New York, NY</p>
+
+          <div class="det-time-row rv" style="--d:.3s">
+            <!-- Lucide clock -->
+            <svg class="det-clock-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <div class="det-time-text">
+              <span class="det-time-ar">From 5:00 PM to 10:30 PM</span>
+              <span class="det-time-en">Eastern Time</span>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap rv" style="--d:.35s">
+            <iframe
+              class="map-frame"
+              title="Conservatory Garden, Central Park, New York, NY"
+              src="https://maps.google.com/maps?q=Conservatory+Garden+Central+Park+New+York+NY&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <div class="det-actions">
+            <a class="btn-burg btn-full rv" style="--d:.4s" href="https://maps.google.com/?q=Conservatory+Garden+Central+Park+New+York+NY" target="_blank" rel="noopener noreferrer">
+              <!-- Lucide map-pin -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Directions</span>
+              <span class="btn-dot">•</span>
+              <span class="btn-en">Map</span>
+            </a>
+
+            <button type="button" class="btn-outline btn-full rv" style="--d:.45s" id="addCalBtn">
+              <!-- Lucide calendar -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 2v4"/>
+                <path d="M16 2v4"/>
+                <rect width="18" height="18" x="3" y="4" rx="2"/>
+                <path d="M3 10h18"/>
+              </svg>
+              <span>Add to calendar</span>
+              <span class="btn-dot">•</span>
+              <span class="btn-en">Save date</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Order of the Day -->
+    <section class="sec sec-order" id="order">
+      <div class="sec-inner order-inner">
+        <img class="sprig-img sway" style="--origin:bottom center;--sd:-5s" src="./sprig.webp" alt="" aria-hidden="true" />
+
+        <h2 class="sec-title-ar rv" style="--d:0s">Schedule</h2>
+        <p class="sec-title-en rv" style="--d:.1s">&nbsp;</p>
+        <p class="sec-sub-ar rv" style="--d:.2s">Our plans for the day</p>
+        <p class="sec-sub-en rv" style="--d:.2s">&nbsp;</p>
+
+        <ol class="timeline">
+          <li class="tl-item rvx" style="--d:0s">
+            <div class="tl-badge tl-cream">
+              <img src="./ic/rings.png" alt="" />
+            </div>
+            <div class="tl-content">
+              <h3 class="tl-ar">Ceremony</h3>
+              <p class="tl-en">Guest seating &amp; vows</p>
+            </div>
+            <div class="tl-time">
+              <span class="tl-time-ar">5:00 PM</span>
+              <span class="tl-time-en">&nbsp;</span>
+            </div>
+          </li>
+
+          <li class="tl-item rvx" style="--d:.12s">
+            <div class="tl-badge tl-pink">
+              <img src="./ic/sparkles.png" alt="" />
+            </div>
+            <div class="tl-content">
+              <h3 class="tl-ar">Cocktail Hour</h3>
+              <p class="tl-en">Drinks, bites &amp; photos</p>
+            </div>
+            <div class="tl-time">
+              <span class="tl-time-ar">5:30 PM</span>
+              <span class="tl-time-en">&nbsp;</span>
+            </div>
+          </li>
+
+          <li class="tl-item rvx" style="--d:.24s">
+            <div class="tl-badge tl-blue">
+              <img src="./ic/utensils-crossed.png" alt="" />
+            </div>
+            <div class="tl-content">
+              <h3 class="tl-ar">Reception &amp; Dinner</h3>
+              <p class="tl-en">Grand entrance &amp; seated dinner</p>
+            </div>
+            <div class="tl-time">
+              <span class="tl-time-ar">6:30 PM</span>
+              <span class="tl-time-en">&nbsp;</span>
+            </div>
+          </li>
+
+          <li class="tl-item rvx" style="--d:.36s">
+            <div class="tl-badge tl-cream">
+              <img src="./ic/cake-slice.png" alt="" />
+            </div>
+            <div class="tl-content">
+              <h3 class="tl-ar">Toasts &amp; Cake Cutting</h3>
+              <p class="tl-en">Speeches &amp; dessert</p>
+            </div>
+            <div class="tl-time">
+              <span class="tl-time-ar">7:30 PM</span>
+              <span class="tl-time-en">&nbsp;</span>
+            </div>
+          </li>
+
+          <li class="tl-item rvx" style="--d:.48s">
+            <div class="tl-badge tl-pink">
+              <img src="./ic/users.png" alt="" />
+            </div>
+            <div class="tl-content">
+              <h3 class="tl-ar">First Dance &amp; Dancing</h3>
+              <p class="tl-en">Music &amp; celebration</p>
+            </div>
+            <div class="tl-time">
+              <span class="tl-time-ar">8:00 PM</span>
+              <span class="tl-time-en">&nbsp;</span>
+            </div>
+          </li>
+
+          <li class="tl-item rvx" style="--d:.60s">
+            <div class="tl-badge tl-blue">
+              <img src="./ic/heart.png" alt="" />
+            </div>
+            <div class="tl-content">
+              <h3 class="tl-ar">Grand Send-Off</h3>
+              <p class="tl-en">Sparkler exit</p>
+            </div>
+            <div class="tl-time">
+              <span class="tl-time-ar">10:30 PM</span>
+              <span class="tl-time-en">&nbsp;</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. RSVP Section (#rsvp) -->
+    <section class="sec sec-rsvp" id="rsvp">
+      <div class="sec-inner rsvp-inner">
+        <img class="rings-img rvs" style="--d:0s" src="./rings.webp" alt="" aria-hidden="true" />
+
+        <h2 class="sec-title-ar rv" style="--d:.1s">RSVP</h2>
+        <p class="sec-title-en rv" style="--d:.2s">&nbsp;</p>
+        <p class="sec-sub-ar rv" style="--d:.3s">We hope you’ll join us</p>
+        <p class="sec-sub-en rv" style="--d:.3s">&nbsp;</p>
+
+        <div class="card rsvp-card rv" style="--d:.4s">
+          <form class="rsvp-form" id="rsvpForm" novalidate>
+            <div class="field">
+              <div class="field-lbl">
+                <label class="lbl-ar" for="guestName">Name <span class="req">*</span></label>
+                <span class="lbl-en">&nbsp;<span class="req"></span></span>
+              </div>
+              <input
+                type="text"
+                id="guestName"
+                name="name"
+                class="input-pill"
+                placeholder="Your name – Your name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <div class="field-lbl">
+                <span class="lbl-ar">Will you attend? <span class="req">*</span></span>
+                <span class="lbl-en">&nbsp;<span class="req"></span></span>
+              </div>
+              <div class="radio-group" role="radiogroup" aria-label="Will you attend?">
+                <label class="radio-opt">
+                  <input type="radio" name="attend" value="yes" required />
+                  <span class="radio-ui" aria-hidden="true"></span>
+                  <span class="radio-texts">
+                    <span class="radio-ar">Joyfully accept</span>
+                    <span class="radio-sep"></span>
+                    <span class="radio-en">&nbsp;</span>
+                  </span>
+                </label>
+
+                <label class="radio-opt">
+                  <input type="radio" name="attend" value="no" />
+                  <span class="radio-ui" aria-hidden="true"></span>
+                  <span class="radio-texts">
+                    <span class="radio-ar">Regretfully decline</span>
+                    <span class="radio-sep"></span>
+                    <span class="radio-en">&nbsp;</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-lbl">
+                <label class="lbl-ar" for="guestMessage">Leave a note</label>
+                <span class="lbl-en">&nbsp;</span>
+              </div>
+              <textarea
+                id="guestMessage"
+                name="message"
+                class="textarea-box"
+                rows="3"
+                placeholder="Your message – Your message"
+              ></textarea>
+            </div>
+
+            <p class="form-err" id="formErr" role="alert" hidden></p>
+
+            <button type="submit" class="btn-burg btn-full">
+              <span>RSVP</span>
+              <span class="btn-dot">•</span>
+              <span class="btn-en">Send</span>
+            </button>
+          </form>
+
+          <div class="rsvp-thanks" id="rsvpThanks" hidden>
+            <div class="thanks-icon" aria-hidden="true">
+              <!-- Lucide check -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"/>
+              </svg>
+            </div>
+            <h3 class="thanks-ar" id="thanksAr"></h3>
+            <p class="thanks-en" id="thanksEn"></p>
+            <p class="thanks-sub-ar" id="thanksSubAr"></p>
+            <p class="thanks-sub-en" id="thanksSubEn"></p>
+            <button type="button" class="thanks-reset" id="rsvpResetBtn">
+              Send another reply
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Dua + Footer Section (#ptDua) -->
+    <section class="sec sec-dua" id="ptDua">
+      <div class="sec-inner dua-inner">
+        <div class="bloom-divider rv" style="--d:0s" aria-hidden="true">
+          <span class="div-line"></span>
+          <img class="div-bloom bloom" src="./bloom.webp" alt="" />
+          <span class="div-line div-line-flip"></span>
+        </div>
+
+        <p class="dua-ar rv" style="--d:.1s">
+          May God bless us both<br />
+          and unite us in goodness
+        </p>
+        <p class="dua-en rv" style="--d:.2s">&nbsp;</p>
+      </div>
+
+      <div class="dua-bouquets" aria-hidden="true">
+        <div class="bouquet-wrap bq-dua-bl">
+          <img class="bouquet mask-lt sway" style="--origin:bottom right;--sd:-2.5s" src="./fl-2.webp" alt="" />
+        </div>
+        <div class="bouquet-wrap bq-dua-br">
+          <img class="bouquet mask-lt sway" style="--origin:bottom right;--sd:-6.5s" src="./fl-4.webp" alt="" />
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <p class="footer-mono rv" style="--d:0s">L&amp;N</p>
+        <p class="footer-ar rv" style="--d:.1s">&nbsp;</p>
+        <p class="footer-en rv" style="--d:.2s">Lily &amp; Noah</p>
+        <p class="footer-date rv" style="--d:.3s">Saturday, May 22, 2027</p>
+      </footer>
+    </section>
+  </main>
+
+  <div class="auto-scroll-dock" id="autoScrollDock" hidden>
+    <button
+      type="button"
+      class="auto-scroll-btn"
+      id="autoScrollBtn"
+      aria-label="Pause auto-scroll / Pause auto-scroll"
+      aria-pressed="true"
+      title="Auto-scroll / Auto-scroll"
+    >
+      <svg class="ico-pause" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <rect x="6" y="5" width="4" height="14" rx="1.2"/>
+        <rect x="14" y="5" width="4" height="14" rx="1.2"/>
+      </svg>
+      <svg class="ico-play" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M8 5.5v13l11-6.5-11-6.5z"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
